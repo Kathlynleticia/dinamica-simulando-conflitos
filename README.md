@@ -1,0 +1,1 @@
+# dinamica-simulando-conflitos
